@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Important Disallow directives to protect sensitive areas
+Disallow: /admin/
+Disallow: /login/
+Disallow: /portal/
+Disallow: /dashboard/
+Disallow: /evaluationpip/
+Disallow: /api/
+Disallow: /private/
+Disallow: /*?* # Disallow URLs with query parameters to prevent duplicate content issues
+Disallow: /*.pdf$ # Disallow crawling of raw PDF files (let them be indexed via HTML pages)
+
+# Sitemaps
+Sitemap: https://www.punjabinclusivityprogram.site/sitemap.xml

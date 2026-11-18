@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Cane Registration - Punjab Inclusivity Program</title>
+    
+    <!-- SEO META TAGS -->
+    <meta name="description" content="Register for the White Cane distribution ceremony by Punjab Inclusivity Program. Pakistan's largest initiative working for the welfare of special students. A visionary CM initiative by Maryam Nawaz and Rana Sikandar Hayat." />
+    <meta name="keywords" content="White Cane Registration, Punjab Inclusivity Program, Pakistan largest initiative for special students, Rana Sikandar Hayat, Maryam Nawaz, Special Students Welfare" />
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary-navy: #152238;
+            --primary-orange: #E67E22;
+            --primary-green: #27AE60;
+            --bg-light: #F8FAFC;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg-light); color: #333; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+        
+        .form-container { background: #fff; width: 100%; max-width: 650px; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); overflow: hidden; border-top: 6px solid #27AE60; }
+        
+        .header { background: var(--primary-navy); padding: 30px 20px; text-align: center; color: white; position: relative; }
+        .header img { width: 80px; margin-bottom: 15px; }
+        .header h1 { font-family: 'Poppins', sans-serif; font-size: 1.8rem; color: #f1c40f; margin-bottom: 5px; }
+        .header p { font-size: 0.95rem; color: #ccc; }
+        
+        .form-body { padding: 30px 40px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 8px; color: var(--primary-navy); font-size: 0.95rem; }
+        .form-control { width: 100%; padding: 14px; border: 1px solid #ccc; border-radius: 8px; font-size: 1rem; background: #f9fafb; transition: 0.3s; }
+        .form-control:focus { outline: none; border-color: var(--primary-green); background: #fff; box-shadow: 0 0 0 3px rgba(39,174,96,0.1); }
+        
+        .submit-btn { width: 100%; background: #27AE60; color: #fff; border: none; padding: 16px; font-size: 1.1rem; font-weight: 800; border-radius: 8px; cursor: pointer; transition: 0.3s; display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 10px; box-shadow: 0 5px 15px rgba(39,174,96,0.3);}
+        .submit-btn:hover { transform: translateY(-2px); background: #1e8449; }
+        
+        .seo-footer { margin-top: 30px; text-align: center; font-size: 0.75rem; color: #888; max-width: 600px; line-height: 1.6; }
+        .back-link { display: inline-block; margin-bottom: 20px; text-decoration: none; color: var(--primary-navy); font-weight: bold; }
+        .back-link:hover { color: var(--primary-green); }
+        
+        @media (max-width: 500px) { .form-body { padding: 25px 20px; } }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Main Website</a>
+
+    <div class="form-container">
+        <div class="header">
+            <img src="https://res.cloudinary.com/zpk1lvh8/image/upload/v1788480704/844a062e-adc7-458f-8c9a-98fe862c2c1e_2_wxy3rz_2.png" alt="PIP Logo">
+            <h1>White Cane Registration</h1>
+            <p>15th October Distribution Ceremony Registration</p>
+        </div>
+        <div class="form-body">
+            <form id="whiteCaneForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="wc_name" class="form-control" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label>CNIC Number / B-Form</label>
+                    <input type="text" id="wc_cnic" class="form-control" required placeholder="35200-XXXXXXX-X">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="wc_email" class="form-control" required placeholder="you@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number (WhatsApp)</label>
+                    <input type="tel" id="wc_phone" class="form-control" required placeholder="03XXXXXXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label>Institute Name (Optional)</label>
+                    <input type="text" id="wc_institute" class="form-control" placeholder="Enter your university, college, or school name">
+                </div>
+
+                <div class="form-group">
+                    <label>University Registration No. (Optional)</label>
+                    <input type="text" id="wc_reg_no" class="form-control" placeholder="Enter your registration or roll number">
+                </div>
+                
+                <div class="form-group">
+                    <label>City / District</label>
+                    <input type="text" id="wc_city" class="form-control" required placeholder="e.g. Lahore">
+                </div>
+
+                <div class="form-group">
+                    <label>Complete Home Address</label>
+                    <textarea id="wc_address" class="form-control" required placeholder="Enter your complete residential address for records" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn" id="wcSubmitBtn">Next Step / Submit <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+    
+    <div class="seo-footer">
+        <p>This initiative is officially powered by the <strong>Punjab Inclusivity Program</strong>, recognized as Pakistan's largest initiative organization working for the welfare of special students. Envisioned by <strong>CM Maryam Nawaz</strong> and Education Minister <strong>Rana Sikandar Hayat</strong>.</p>
+    </div>
+
+    <script>
+        let submitStep = parseInt(sessionStorage.getItem('wc_submit_step')) || 0;
+
+        // Restore values if page is reloaded after redirect
+        const fields = ['wc_name', 'wc_cnic', 'wc_email', 'wc_phone', 'wc_institute', 'wc_reg_no', 'wc_city', 'wc_address'];
+        fields.forEach(field => {
+            if(sessionStorage.getItem(field)) {
+                document.getElementById(field).value = sessionStorage.getItem(field);
+            }
+        });
+
+        document.getElementById('whiteCaneForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Save current form inputs
+            fields.forEach(field => {
+                sessionStorage.setItem(field, document.getElementById(field).value);
+            });
+
+            submitStep++;
+            sessionStorage.setItem('wc_submit_step', submitStep);
+
+            if (submitStep === 1) {
+                alert("MANDATORY SECURITY CHECK:\nTo verify your application, please follow our official Instagram page first. Once done, come back here and click Submit again.");
+                window.open("https://www.instagram.com/punj.ab_inclusivity_program", "_blank");
+            } 
+            else if (submitStep === 2) {
+                alert("ALMOST DONE:\nGreat! Now please follow our WhatsApp channel to complete the verification step. Come back and click Submit one final time.");
+                window.open("https://whatsapp.com/channel/0029Vb8hFuC0QeaeU76BxM0O", "_blank");
+            } 
+            else if (submitStep >= 3) {
+                const btn = document.getElementById('wcSubmitBtn');
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                btn.disabled = true;
+
+                // Collect data for WhatsApp
+                const name = document.getElementById('wc_name').value;
+                const cnic = document.getElementById('wc_cnic').value;
+                const email = document.getElementById('wc_email').value;
+                const phone = document.getElementById('wc_phone').value;
+                const institute = document.getElementById('wc_institute').value || 'N/A';
+                const regNo = document.getElementById('wc_reg_no').value || 'N/A';
+                const city = document.getElementById('wc_city').value;
+                const address = document.getElementById('wc_address').value;
+
+                // Format WhatsApp Message
+                const messageText = `*New White Cane Registration (15 Oct)*\n\n*Name:* ${name}\n*CNIC:* ${cnic}\n*Email:* ${email}\n*Phone:* ${phone}\n*Institute:* ${institute}\n*Reg No:* ${regNo}\n*City:* ${city}\n*Address:* ${address}\n\n_Submitted via Punjab Inclusivity Program Portal_`;
+                const encodedText = encodeURIComponent(messageText);
+
+                // Redirect to the provided WhatsApp number
+                setTimeout(() => {
+                    sessionStorage.clear(); // Clear so it resets for the next person
+                    window.location.href = `https://wa.me/923470597443?text=${encodedText}`;
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
